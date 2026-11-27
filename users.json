@@ -1,0 +1,17 @@
+{
+  "users": {
+    "3": {
+      "id": 3,
+      "name": "Ahmed Mohamed",
+      "age": 22,
+      "email": "ahmed2026@gmail.com"
+    },
+    "4": {
+      "id": 4,
+      "name": "Sara",
+      "age": 21,
+      "email": "sara2026@gmail.com"
+    }
+  },
+  "nextId": 5
+}
